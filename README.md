@@ -12,6 +12,7 @@
 
 <p align="center">
   <a href="#about-us">About us</a> ·
+  <a href="#our-mods">Our mods</a> ·
   <a href="#what-we-build">What we build</a> ·
   <a href="#brand-kit">Brand kit</a> ·
   <a href="#whats-in-this-repo">What's in this repo</a> ·
@@ -27,8 +28,16 @@
 This is our core repo: who we are, how we name things, and the brand every Tasman Heavy mod wears.
 
 <p align="center">
-  <img src="1.%20Branding/readme/status-in-fabrication.svg" alt="In fabrication: no mods released yet" width="100%">
+  <a href="https://github.com/Tasman-Heavy/dirt-town-physics-lab"><img src="1.%20Branding/readme/status-physics-lab-beta.svg" alt="Now in beta: Physics Lab, our first Dirt Town mod" width="100%"></a>
 </p>
+
+<img src="1.%20Branding/readme/divider.svg" alt="" width="100%">
+
+## Our mods
+
+| Mod | What it does | Status |
+| :--- | :--- | :--- |
+| [**Physics Lab**](https://github.com/Tasman-Heavy/dirt-town-physics-lab) | Live per-wheel physics for whatever you drive: loads, slip, suspension and tyre forces, for tuning vehicle mods | [Beta](https://github.com/Tasman-Heavy/dirt-town-physics-lab/releases) |
 
 <img src="1.%20Branding/readme/divider.svg" alt="" width="100%">
 
@@ -111,7 +120,7 @@ Building something with them? Use [`brand-tokens.json`](1.%20Branding/brand-toke
 
 ## Usage
 
-© Tasman Heavy, Tasman Group. All rights reserved. Please don't re-upload or repack our work without permission.
+© Tasman Heavy, Tasman Group. All rights reserved. Please don't re-upload or repack our work without permission. Where a mod's repo has its own licence, that licence applies to the mod.
 
 *Dirt Town* belongs to its developers. Tasman Heavy is a fan modding group and isn't affiliated with them.
 

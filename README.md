@@ -26,23 +26,34 @@
 
 This is our core repo: who we are, how we name things, and the brand every Tasman Heavy mod wears.
 
-> [!NOTE]
-> We're just getting started. No mods have been released yet.
+<p align="center">
+  <img src="1.%20Branding/readme/status-in-fabrication.svg" alt="In fabrication: no mods released yet" width="100%">
+</p>
+
+<img src="1.%20Branding/readme/divider.svg" alt="" width="100%">
 
 ## What we build
 
-| | Focus |
-| :--- | :--- |
-| 🚜 **Machines** | High-tonnage dozers, excavators and haulers |
-| ⛏️ **Quarry gear** | Site equipment for moving serious dirt |
-| 🔩 **Attachments** | Working tools for the machines that carry them |
+<p align="center">
+  <img src="1.%20Branding/readme/card-dozers.svg" alt="Dozers" width="32%">
+  <img src="1.%20Branding/readme/card-excavators.svg" alt="Excavators" width="32%">
+  <img src="1.%20Branding/readme/card-haulers.svg" alt="Haulers" width="32%">
+  <img src="1.%20Branding/readme/card-quarry.svg" alt="Quarry gear" width="32%">
+  <img src="1.%20Branding/readme/card-attachments.svg" alt="Attachments" width="32%">
+</p>
 
 Everything we release carries the **`TSM-HVY`** tag, so it's easy to spot:
+
+<p align="center">
+  <img src="1.%20Branding/readme/id-plate.svg" alt="Internal ID format: TSM, HVY, then the asset code" width="100%">
+</p>
 
 ```text
 [TSM-HVY] Pack or Vehicle Name     ← release title
 TSM-HVY-<ASSET_CODE>               ← internal ID
 ```
+
+<img src="1.%20Branding/readme/divider.svg" alt="" width="100%">
 
 ## Brand kit
 
@@ -59,32 +70,44 @@ TSM-HVY-<ASSET_CODE>               ← internal ID
 
 ### Pick a version
 
+<p align="center">
+  <img src="1.%20Branding/readme/decal-preview.svg" alt="White logos on dark paint, black logos on amber and on light paint" width="100%">
+</p>
+
 | Version | Best for | Files |
 | :--- | :--- | :--- |
 | **Full colour** | Pages, banners, thumbnails | [`core`](1.%20Branding/core) · [`steam`](1.%20Branding/steam) · [`discord`](1.%20Branding/discord) · [`github`](1.%20Branding/github) |
 | **White** | Decals on dark paint | [`logo`](1.%20Branding/white/logo) · [`text`](1.%20Branding/white/text) |
 | **Black** | Decals on light or bright paint | [`logo`](1.%20Branding/black/logo) · [`text`](1.%20Branding/black/text) |
 
-Every graphic comes as SVG and PNG.
+Every logo and banner comes as SVG and PNG. The page graphics in [`readme`](1.%20Branding/readme) are SVG only.
 
 ### Colours
 
-| Swatch | Name | Hex |
-| :--- | :--- | :--- |
-| ![Hazard Amber](https://img.shields.io/badge/%20-%20-F5B400?style=for-the-badge&labelColor=F5B400) | **Hazard Amber** | `#F5B400` |
-| ![Heavy Steel](https://img.shields.io/badge/%20-%20-4B5563?style=for-the-badge&labelColor=4B5563) | **Heavy Steel** | `#4B5563` |
-| ![Steel Light](https://img.shields.io/badge/%20-%20-6B7280?style=for-the-badge&labelColor=6B7280) | **Steel Light** | `#6B7280` |
-| ![Iron Charcoal](https://img.shields.io/badge/%20-%20-111827?style=for-the-badge&labelColor=111827) | **Iron Charcoal** | `#111827` |
-| ![Slate Mist](https://img.shields.io/badge/%20-%20-9CA3AF?style=for-the-badge&labelColor=9CA3AF) | **Slate Mist** | `#9CA3AF` |
-| ![Concrete Off-White](https://img.shields.io/badge/%20-%20-F3F4F6?style=for-the-badge&labelColor=F3F4F6) | **Concrete Off-White** | `#F3F4F6` |
+<p align="center">
+  <img src="1.%20Branding/readme/palette.svg" alt="Hazard Amber #F5B400, Heavy Steel #4B5563, Steel Light #6B7280, Iron Charcoal #111827, Slate Mist #9CA3AF, Concrete Off-White #F3F4F6" width="100%">
+</p>
+
+| Name | Hex |
+| :--- | :--- |
+| **Hazard Amber** | `#F5B400` |
+| **Heavy Steel** | `#4B5563` |
+| **Steel Light** | `#6B7280` |
+| **Iron Charcoal** | `#111827` |
+| **Slate Mist** | `#9CA3AF` |
+| **Concrete Off-White** | `#F3F4F6` |
 
 Building something with them? Use [`brand-tokens.json`](1.%20Branding/brand-tokens.json).
+
+<img src="1.%20Branding/readme/divider.svg" alt="" width="100%">
 
 ## What's in this repo
 
 | Folder | Contents |
 | :--- | :--- |
 | [`1. Branding`](1.%20Branding) | The current brand kit. Use these files. |
+
+<img src="1.%20Branding/readme/divider.svg" alt="" width="100%">
 
 ## Usage
 

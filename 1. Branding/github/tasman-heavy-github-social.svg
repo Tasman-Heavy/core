@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-label="Tasman Heavy GitHub Social Card">
+  <rect width="1280" height="640" fill="#0D1117"/>
+  <rect x="48" y="48" width="1184" height="544" rx="16" fill="#161B22" stroke="#30363D" stroke-width="2"/>
+  <rect x="48" y="48" width="14" height="544" rx="6" fill="#F5B400"/>
+  <g transform="translate(230, 320)">
+    <circle r="112" fill="#0D1117" stroke="#F5B400" stroke-width="14" stroke-dasharray="32 20"/>
+    <polygon points="-58,-44 58,-44 40,-16 16,-16 16,66 0,88 -16,66 -16,-16 -40,-16" fill="#F3F4F6"/>
+    <polygon points="0,-44 58,-44 40,-16 16,-16 16,66 0,88" fill="#F5B400"/>
+  </g>
+  <text x="392" y="236" font-family="'Segoe UI', Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="4" fill="#8B949E">TASMAN GROUP  /  OPEN SOURCE &amp; MODS</text>
+  <text x="388" y="330" font-family="'Arial Black', 'Segoe UI', sans-serif" font-weight="900" font-size="86" letter-spacing="3" fill="#F3F4F6">TASMAN HEAVY</text>
+  <text x="392" y="392" font-family="'Segoe UI', Arial, sans-serif" font-weight="500" font-size="28" fill="#C9D1D9">Dirt Town vehicle packs, configs, tooling &amp; build pipelines</text>
+  <rect x="392" y="438" width="168" height="44" rx="8" fill="#21262D" stroke="#F5B400" stroke-width="1.5"/>
+  <text x="476" y="467" text-anchor="middle" font-family="monospace" font-weight="700" font-size="18" fill="#F5B400">DIRT TOWN</text>
+  <rect x="578" y="438" width="188" height="44" rx="8" fill="#21262D" stroke="#30363D" stroke-width="1.5"/>
+  <text x="672" y="467" text-anchor="middle" font-family="monospace" font-weight="700" font-size="18" fill="#E6EDF3">MANUFACTURING</text>
+  <rect x="784" y="438" width="144" height="44" rx="8" fill="#21262D" stroke="#30363D" stroke-width="1.5"/>
+  <text x="856" y="467" text-anchor="middle" font-family="monospace" font-weight="700" font-size="18" fill="#E6EDF3">MOD KIT</text>
+</svg>

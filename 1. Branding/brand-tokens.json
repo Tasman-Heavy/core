@@ -1,0 +1,14 @@
+{
+  "parent": "Tasman Group",
+  "division": "Tasman Heavy",
+  "game": "Dirt Town",
+  "prefix": "TSM-HVY",
+  "palette": {
+    "hazardAmber": "#F5B400",
+    "heavySteel": "#4B5563",
+    "steelLight": "#6B7280",
+    "ironCharcoal": "#111827",
+    "concreteOffWhite": "#F3F4F6",
+    "slateMist": "#9CA3AF"
+  }
+}

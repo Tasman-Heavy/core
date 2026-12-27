@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="Tasman Heavy Steam Workshop Banner">
+  <defs>
+    <linearGradient id="steamBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0F17"/>
+      <stop offset="60%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#1F2937"/>
+    </linearGradient>
+    <pattern id="hazardStripes" width="28" height="28" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="14" height="28" fill="#F5B400"/>
+      <rect x="14" width="14" height="28" fill="#111827"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="400" fill="url(#steamBg)"/>
+  <g opacity="0.12" stroke="#9CA3AF" stroke-width="1">
+    <line x1="0" y1="80" x2="1200" y2="80"/>
+    <line x1="0" y1="200" x2="1200" y2="200"/>
+    <line x1="0" y1="320" x2="1200" y2="320"/>
+    <line x1="360" y1="0" x2="360" y2="400"/>
+    <line x1="840" y1="0" x2="840" y2="400"/>
+  </g>
+  <polygon points="790,0 1200,0 1200,400 690,400" fill="#18202C" opacity="0.85"/>
+  <polygon points="776,0 794,0 694,400 676,400" fill="#F5B400"/>
+  <rect x="0" y="376" width="1200" height="24" fill="url(#hazardStripes)"/>
+  <g transform="translate(155, 192)">
+    <circle r="92" fill="#111827" stroke="#4B5563" stroke-width="6"/>
+    <circle r="76" fill="none" stroke="#F5B400" stroke-width="12" stroke-dasharray="22 13"/>
+    <polygon points="-46,-36 46,-36 32,-12 12,-12 12,56 0,72 -12,56 -12,-12 -32,-12" fill="#F5B400"/>
+    <polygon points="0,-36 46,-36 32,-12 12,-12 12,56 0,72" fill="#6B7280" opacity="0.72"/>
+  </g>
+  <text x="285" y="168" font-family="'Arial Black', 'Impact', 'Segoe UI', sans-serif" font-weight="900" font-size="84" letter-spacing="4" fill="#F3F4F6">TASMAN</text>
+  <text x="285" y="238" font-family="'Arial Black', 'Impact', 'Segoe UI', sans-serif" font-weight="800" font-size="48" letter-spacing="14" fill="#F5B400">HEAVY</text>
+  <text x="288" y="280" font-family="'Segoe UI', Arial, sans-serif" font-weight="700" font-size="15" letter-spacing="2" fill="#9CA3AF">DIRT TOWN MODDING &amp; MANUFACTURING</text>
+  <text x="288" y="304" font-family="'Segoe UI', Arial, sans-serif" font-weight="700" font-size="15" letter-spacing="2" fill="#9CA3AF">//  TASMAN GROUP</text>
+  <rect x="855" y="118" width="290" height="148" rx="8" fill="#111827" stroke="#4B5563" stroke-width="2"/>
+  <text x="880" y="156" font-family="'Segoe UI', Arial, sans-serif" font-weight="700" font-size="15" letter-spacing="3" fill="#F5B400">DIVISION SPEC</text>
+  <text x="880" y="192" font-family="'Segoe UI', Arial, sans-serif" font-weight="600" font-size="20" fill="#F3F4F6">Fleet &amp; Quarry Iron</text>
+  <text x="880" y="224" font-family="'Segoe UI', Arial, sans-serif" font-weight="500" font-size="16" fill="#9CA3AF">Vehicles • Attachments • Packs</text>
+  <line x1="880" y1="244" x2="1120" y2="244" stroke="#374151" stroke-width="2"/>
+</svg>

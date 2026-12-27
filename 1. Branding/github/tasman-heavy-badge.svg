@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 32" width="260" height="32" role="img" aria-label="Tasman Heavy Division Badge">
+  <rect width="116" height="32" rx="4" fill="#161B22" stroke="#30363D"/>
+  <rect x="116" width="144" height="32" rx="4" fill="#F5B400"/>
+  <rect x="112" width="8" height="32" fill="#F5B400"/>
+  <text x="58" y="21" text-anchor="middle" font-family="monospace" font-weight="700" font-size="13" fill="#E6EDF3">TASMAN GROUP</text>
+  <text x="188" y="21" text-anchor="middle" font-family="monospace" font-weight="800" font-size="13" fill="#111827">TASMAN HEAVY</text>
+</svg>

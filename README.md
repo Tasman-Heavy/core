@@ -6,6 +6,7 @@
   <img src="https://img.shields.io/badge/Game-Dirt%20Town-F5B400?style=for-the-badge&labelColor=111827" alt="Game: Dirt Town">
   <img src="https://img.shields.io/badge/Prefix-TSM--HVY-4B5563?style=for-the-badge&labelColor=111827" alt="Prefix: TSM-HVY">
   <img src="https://img.shields.io/badge/Parent-Tasman%20Group-6B7280?style=for-the-badge&labelColor=111827" alt="Parent: Tasman Group">
+  <a href="https://discord.gg/MtAfs3Kf98"><img src="https://img.shields.io/badge/Discord-Join%20us-F5B400?style=for-the-badge&labelColor=111827" alt="Join our Discord"></a>
 </p>
 
 <h3 align="center">Heavy iron for Dirt Town.</h3>
@@ -13,6 +14,7 @@
 <p align="center">
   <a href="#about-us">About us</a> ·
   <a href="#our-mods">Our mods</a> ·
+  <a href="#in-the-works">In the works</a> ·
   <a href="#what-we-build">What we build</a> ·
   <a href="#brand-kit">Brand kit</a> ·
   <a href="#whats-in-this-repo">What's in this repo</a> ·
@@ -28,7 +30,7 @@
 This is our core repo: who we are, how we name things, and the brand every Tasman Heavy mod wears.
 
 <p align="center">
-  <a href="https://github.com/Tasman-Heavy/dirt-town-physics-lab"><img src="1.%20Branding/readme/status-physics-lab-beta.svg" alt="Now in beta: Physics Lab, our first Dirt Town mod" width="100%"></a>
+  <a href="https://github.com/Tasman-Heavy/dirt-town-physics-lab"><img src="1.%20Branding/readme/status-physics-lab-beta.svg" alt="Now in beta: Physics Lab, live per-wheel physics for whatever you drive" width="100%"></a>
 </p>
 
 <img src="1.%20Branding/readme/divider.svg" alt="" width="100%">
@@ -37,7 +39,29 @@ This is our core repo: who we are, how we name things, and the brand every Tasma
 
 | Mod | What it does | Status |
 | :--- | :--- | :--- |
+| [**TH FMX Tipper**](https://steamcommunity.com/sharedfiles/filedetails/?id=3857620773) | An Aussie-style tipper truck with fifteen layouts, from 6x4 to 8x4 tridem | [On the Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3857620773) |
 | [**Physics Lab**](https://github.com/Tasman-Heavy/dirt-town-physics-lab) | Live per-wheel physics for whatever you drive: loads, slip, suspension and tyre forces, for tuning vehicle mods | [Beta](https://github.com/Tasman-Heavy/dirt-town-physics-lab/releases) |
+
+<img src="1.%20Branding/readme/divider.svg" alt="" width="100%">
+
+## In the works
+
+These are still being tested, so there's nothing to download yet. The pictures are renders of the models.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Tasman-Heavy/.github/main/profile/images/th150.jpg" alt="The TH150 excavator lifting a full bucket in a quarry" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Tasman-Heavy/.github/main/profile/images/x14.jpg" alt="The X14 tiltrotator on the TH150's arm, with its gripper open" width="49%">
+  <img src="https://raw.githubusercontent.com/Tasman-Heavy/.github/main/profile/images/s70.jpg" alt="Two grapples, a ripper and a grading beam in front of the TH150" width="49%">
+</p>
+
+| Mod | What it is |
+| :--- | :--- |
+| **TH150** | A tracked excavator with a working cab, a dig-assist screen and six interchangeable buckets |
+| **X14** | A tiltrotator attachment that tilts, rotates and grips |
+| **S70 attachments** | A grading beam, a ripper and two grapples |
 
 <img src="1.%20Branding/readme/divider.svg" alt="" width="100%">
 

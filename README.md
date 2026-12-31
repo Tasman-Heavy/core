@@ -54,14 +54,14 @@ These are still being tested, so there's nothing to download yet. The pictures a
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Tasman-Heavy/.github/main/profile/images/x14.jpg" alt="The X14 tiltrotator on the TH150's arm, with its gripper open" width="49%">
-  <img src="https://raw.githubusercontent.com/Tasman-Heavy/.github/main/profile/images/s70.jpg" alt="Two grapples, a ripper and a grading beam in front of the TH150" width="49%">
+  <img src="https://raw.githubusercontent.com/Tasman-Heavy/.github/main/profile/images/buckets.jpg" alt="The nine Tasman Heavy buckets lined up in front of the TH150" width="49%">
 </p>
 
 | Mod | What it is |
 | :--- | :--- |
-| **TH150** | A tracked excavator with a working cab, a dig-assist screen and six interchangeable buckets |
+| **TH150** | A tracked excavator with a working cab and a dig-assist screen |
 | **X14** | A tiltrotator attachment that tilts, rotates and grips |
-| **S70 attachments** | A grading beam, a ripper and two grapples |
+| **Buckets** | Nine buckets for digging, trenching, grading and ditching, including one that tilts |
 
 <img src="1.%20Branding/readme/divider.svg" alt="" width="100%">
 
